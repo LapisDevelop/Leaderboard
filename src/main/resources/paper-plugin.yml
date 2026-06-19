@@ -1,0 +1,6 @@
+name: LapisLeaderboard
+version: '${version}'
+
+main: lapisdev.com.lapisLeaderboard.general.LapisLeaderboard
+api-version: '26.1.2'
+load: POSTWORLD
